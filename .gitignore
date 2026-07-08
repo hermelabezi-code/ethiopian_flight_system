@@ -1,0 +1,22 @@
+# XAMPP / PHP ignores
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Composer (if used later)
+vendor/
+
+# Environment files (VERY IMPORTANT)
+.env
+
+# Cache
+cache/
+
+config/mail.php
